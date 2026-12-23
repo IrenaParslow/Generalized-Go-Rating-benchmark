@@ -1,0 +1,28 @@
+{
+  "release": "GoRank-6.4-Ownership-20261222",
+  "sha256": {
+    "OWNERSHIP.md": "03bacc76864f1e4dcc41c4b6c1b4035704af2acbd27d6cccd72ac6dec7508d89",
+    "README.md": "40fbbbe1aac68a957aa4fee3dbf76eeb665974f34ee9545e90f92f0855edd3b2",
+    "SCORING.md": "518b3d3cc850778c7f665ab33a0945d6e16e9c4137f11af7793528800a812439",
+    "TASK.md": "e3d3323dcf33d6c4e43d11ae777068f61d0384b516b7a0c6db3e635d6722f38f",
+    "cases.csv": "f1729fd6fce0a0ba925a61345fb86220794d3eb65e7b573f8112376961f3d37e",
+    "fox.xz": "8eae417b30dc502b57f815e18a0b2ca633f514849cfb9c533dd6b53b84894c69",
+    "fox_grade.py": "be0e6ef21712f8cfa83bea15bd2077159db7323e705e58502260f425cf55238a",
+    "fox_score.py": "b634fabc3252d1abd418a0d82b75b5b2d06846a82efe40cac749b65cf974536c",
+    "freeze.py": "2f1fe1e613e8c54b33c912eec1a7542dfcdc3ae37ed5f78549e81f2f1378b4f9",
+    "kit.py": "f4bd35f5ef78627f99837cc6aab583eff2ede9bfbcab279cf3430d1b34f51445",
+    "labels.csv": "f6aa2245334c3839e2123cab9c4131a3c4145c9b38faa24ef043a86ecc3afb6f",
+    "model.py": "831ed3779cd4f6b878edd28bfad038f2476595f9c36f622333a7c93da0dddcb5",
+    "open.xz": "9750d6fae0a2c09f2097400b37f71d3cdc0194040a46a238f40d21a95142b1e1",
+    "ownership.py": "663d45a8084e26dc6ef463fb0e74356145dbd4106142861d125e7827ab88105a",
+    "ownership_fox.xz": "0be4449db7d9aa84d22345d49cc6673854353a1f9bb37caa57d5e91e58a179b8",
+    "ownership_open.xz": "7fa60c59d7385112d1ec2e168f2eab8b735c34e5eefd456fe30b2d45c5b58716",
+    "pair_layer.py": "29a1361fd067ebe73b3b315648ce4e9c7de446228a65176fbad755b4474a13d0",
+    "requirements.txt": "9784c3f87f727e9f48313e3c7561f77a71d460de165185be852e0dec231b59b9",
+    "schema.json": "47bc3b47cb077057a06c3e014d0816f54ae16962bca9d15b04ff952d4a7aaa0b",
+    "score.py": "3e30707db17eff4a6f1737bb0766ecdf15ae8e3a2bf822add357f41ae4cdcc7e",
+    "splits.py": "ffb494757c05fb4788c1a0b4e526eab2c3a631d22ab498138e947290fbaeb4e4",
+    "test_fox.py": "6b1956d5f9e4ee1d619d450c1caf36fddf2ca2faae8cde471c89e208f93759dc",
+    "train.py": "72bd02888be9b2f1ee30f7c484cbf846e4b2900adac938b8790e8c42a39e9824"
+  }
+}

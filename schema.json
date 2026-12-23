@@ -1,0 +1,106 @@
+{
+  "fox": [
+    "loss100",
+    "winloss100",
+    "rank100",
+    "share100",
+    "policy",
+    "best",
+    "entropy",
+    "h3",
+    "h9",
+    "h9best",
+    "h9entropy",
+    "h9rank"
+  ],
+  "open": [
+    "loss100",
+    "winloss100",
+    "rank100",
+    "share100",
+    "policy",
+    "h3",
+    "h9",
+    "h9rank",
+    "loss400",
+    "winloss400",
+    "rank400",
+    "share400",
+    "h2023",
+    "pre9",
+    "h6",
+    "h1k",
+    "h5k",
+    "h2018"
+  ],
+  "ownership": {
+    "dtype": "float32",
+    "key": "ownership",
+    "order": "same mode, case and decision order as scalar stream",
+    "scale": 16,
+    "scales": [
+      16,
+      16,
+      2,
+      2,
+      2
+    ],
+    "shape": [
+      "T",
+      19,
+      19
+    ],
+    "storage": "int8",
+    "summaries": [
+      "ownership_local",
+      "ownership_local_after",
+      "ownership_delta",
+      "ownership_motion",
+      "ownership_settling"
+    ],
+    "summary_storage": "little-endian int16",
+    "timing": "before",
+    "view": "mover"
+  },
+  "prediction": {
+    "fox": "Elo of one grade, nearest anchor, midpoint ties weaker, 0 bot odds",
+    "open": "Elo and p_bot",
+    "router": "open p_bot only"
+  },
+  "scales": {
+    "fox": [
+      20,
+      20,
+      1,
+      200,
+      50,
+      50,
+      100,
+      50,
+      50,
+      50,
+      100,
+      1
+    ],
+    "open": [
+      20,
+      20,
+      1,
+      200,
+      50,
+      50,
+      50,
+      1,
+      20,
+      20,
+      1,
+      200,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50
+    ]
+  }
+}
